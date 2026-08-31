@@ -1,0 +1,338 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hello chatbot",
+        "hey there",
+        "hi there",
+        "can you help me"
+      ],
+      "responses": [
+        "Hello! 👋 How can I help you today?",
+        "Hi! 🎓 I'm your Student Support Assistant. What would you like to know?",
+        "Hello! I'm here to help with your college-related questions."
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "how can I apply for admission",
+        "what is the admission process",
+        "how do I get admission",
+        "college admission process",
+        "admission requirements",
+        "what documents are needed for admission",
+        "when does admission start",
+        "how can I take admission",
+        "what is required for admission",
+        "tell me about admissions"
+      ],
+      "responses": [
+        "The admission process generally includes checking eligibility, submitting an application, providing required documents, and completing the admission formalities.",
+        "For admission-related information, please check the official admission guidelines or contact the college admission office.",
+        "You can contact the admission office for current eligibility, documents, deadlines, and application details."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "what are the college fees",
+        "how much is the tuition fee",
+        "tell me about fees",
+        "what is the fee structure",
+        "how can I pay my fees",
+        "when is the fee deadline",
+        "semester fees",
+        "college fee payment",
+        "fee payment process",
+        "how much fees do I have to pay"
+      ],
+      "responses": [
+        "The fee structure depends on the program and academic year. Please check the latest official fee notice for the exact amount.",
+        "For current fee details and payment deadlines, please contact the accounts or administration department.",
+        "You can check the student portal or official college notice for the latest fee information."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "what courses are available",
+        "which courses does the college offer",
+        "tell me about courses",
+        "what programs are available",
+        "available degree programs",
+        "what can I study",
+        "which branches are available",
+        "what departments are there",
+        "tell me about academic programs",
+        "courses offered by college"
+      ],
+      "responses": [
+        "The college offers multiple academic programs across different departments. Please check the official academic information for the current list.",
+        "You can explore the college departments and programs to find the course that matches your interests."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "when are the exams",
+        "when will exams start",
+        "exam schedule",
+        "exam timetable",
+        "when is my examination",
+        "tell me about exams",
+        "semester examination date",
+        "when are semester exams",
+        "exam dates",
+        "where can I find exam schedule"
+      ],
+      "responses": [
+        "The examination schedule is generally published through official college notices or the student portal.",
+        "Please check the latest examination notice or contact the examination department for the confirmed schedule.",
+        "Your exam timetable should be available through the official student communication channels."
+      ]
+    },
+    {
+      "tag": "results",
+      "patterns": [
+        "when will results come",
+        "where can I check my result",
+        "how can I check results",
+        "semester result",
+        "exam result",
+        "result date",
+        "where are results published",
+        "how to download result",
+        "tell me about results",
+        "when will semester results be declared"
+      ],
+      "responses": [
+        "Results are generally published through the official student portal or university examination system.",
+        "Please check the official result portal for the latest result updates.",
+        "If your result is not available, contact the examination department for assistance."
+      ]
+    },
+    {
+      "tag": "timetable",
+      "patterns": [
+        "where can I find my timetable",
+        "class timetable",
+        "lecture schedule",
+        "today timetable",
+        "where is the class schedule",
+        "when are my classes",
+        "tell me my timetable",
+        "semester timetable",
+        "college timetable",
+        "how can I check my timetable"
+      ],
+      "responses": [
+        "You can usually find your timetable through the student portal, department notice board, or official class communication group.",
+        "Please check the latest timetable shared by your department."
+      ]
+    },
+    {
+      "tag": "attendance",
+      "patterns": [
+        "how can I check attendance",
+        "what is my attendance",
+        "attendance percentage",
+        "attendance requirement",
+        "minimum attendance",
+        "how much attendance is required",
+        "attendance rules",
+        "where can I see attendance",
+        "attendance shortage",
+        "tell me about attendance"
+      ],
+      "responses": [
+        "You can usually check your attendance through the student portal or by contacting your department.",
+        "Attendance requirements depend on the applicable college or university rules. Please check the latest academic regulations.",
+        "If you have an attendance shortage, contact your faculty or department for guidance."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library timings",
+        "when does the library open",
+        "when does the library close",
+        "tell me about library",
+        "library facilities",
+        "how can I borrow a book",
+        "library rules",
+        "can I issue books",
+        "library membership",
+        "where is the library"
+      ],
+      "responses": [
+        "The library provides academic resources and study facilities. Please check the latest notice for current timings.",
+        "You can contact the library staff for information about book issue, return rules, and membership.",
+        "Please check the library notice board or official portal for current library timings."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "tell me about hostel",
+        "hostel facilities",
+        "how can I apply for hostel",
+        "hostel admission",
+        "hostel fees",
+        "hostel rules",
+        "is hostel available",
+        "hostel rooms",
+        "hostel timings",
+        "hostel information"
+      ],
+      "responses": [
+        "For hostel availability, fees, room allocation, and rules, please contact the hostel administration.",
+        "Hostel facilities and policies may vary by academic year. Please check the latest hostel notice.",
+        "You can contact the hostel office for current accommodation and application details."
+      ]
+    },
+    {
+      "tag": "placements",
+      "patterns": [
+        "tell me about placements",
+        "placement process",
+        "how are placements",
+        "campus placement",
+        "placement eligibility",
+        "which companies visit campus",
+        "placement preparation",
+        "when do placements start",
+        "placement cell",
+        "how can I get placement"
+      ],
+      "responses": [
+        "The placement cell generally coordinates recruitment drives, training, and career opportunities for eligible students.",
+        "For current placement companies, eligibility criteria, and recruitment schedules, please contact the placement cell.",
+        "You can prepare for placements by developing technical skills, communication skills, projects, and interview skills."
+      ]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": [
+        "are scholarships available",
+        "how can I apply for scholarship",
+        "scholarship information",
+        "scholarship eligibility",
+        "scholarship form",
+        "who can get scholarship",
+        "scholarship process",
+        "tell me about scholarships",
+        "financial aid",
+        "scholarship deadline"
+      ],
+      "responses": [
+        "Scholarship availability and eligibility depend on the applicable scholarship scheme. Please check the latest official notice.",
+        "You can contact the scholarship or administration office for current scholarship opportunities and application deadlines.",
+        "Make sure to check the eligibility requirements and required documents before applying."
+      ]
+    },
+    {
+      "tag": "facilities",
+      "patterns": [
+        "what facilities are available",
+        "college facilities",
+        "campus facilities",
+        "tell me about campus",
+        "what is available on campus",
+        "sports facilities",
+        "computer labs",
+        "laboratories",
+        "student facilities",
+        "campus infrastructure"
+      ],
+      "responses": [
+        "College facilities may include classrooms, laboratories, library, sports facilities, student services, and other campus resources.",
+        "For the most accurate information about current campus facilities, please check the official college information."
+      ]
+    },
+    {
+      "tag": "academic_calendar",
+      "patterns": [
+        "academic calendar",
+        "semester calendar",
+        "when does semester start",
+        "when does semester end",
+        "holiday schedule",
+        "college holidays",
+        "academic schedule",
+        "semester dates",
+        "when does college reopen",
+        "academic year schedule"
+      ],
+      "responses": [
+        "The academic calendar contains important dates such as semester commencement, examinations, holidays, and academic activities.",
+        "Please check the latest official academic calendar published by the college or university."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "how can I contact the college",
+        "college contact number",
+        "college email",
+        "admission office contact",
+        "who should I contact",
+        "contact administration",
+        "contact details",
+        "college office",
+        "how do I contact support",
+        "student support contact"
+      ],
+      "responses": [
+        "For official contact details, please check the college website or student portal.",
+        "You can contact the relevant department or administration office for student support."
+      ]
+    },
+    {
+      "tag": "general_faq",
+      "patterns": [
+        "where can I get college information",
+        "student information",
+        "I need college information",
+        "help me with college information",
+        "where can I find information",
+        "student support",
+        "college help",
+        "I have a college question",
+        "I need help",
+        "can you help with college questions"
+      ],
+      "responses": [
+        "Sure! I can help with common questions about admissions, fees, courses, exams, attendance, library, hostel, scholarships, and placements.",
+        "Ask me a question about your college services and I'll try to help."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "thank you",
+        "thanks",
+        "thanks for helping",
+        "that is all",
+        "exit",
+        "have a good day"
+      ],
+      "responses": [
+        "You're welcome! 😊 Have a great day!",
+        "Goodbye! 👋 All the best with your studies!",
+        "You're welcome! Feel free to ask again whenever you need help."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+good morning,greeting
+good afternoon,greeting
+good evening,greeting
+hello chatbot,greeting
+hey there,greeting
+hi there,greeting
+can you help me,greeting
+how can I apply for admission,admission
+what is the admission process,admission
+how do I get admission,admission
+college admission process,admission
+admission requirements,admission
+what documents are needed for admission,admission
+when does admission start,admission
+how can I take admission,admission
+what is required for admission,admission
+tell me about admissions,admission
+what are the college fees,fees
+how much is the tuition fee,fees
+tell me about fees,fees
+what is the fee structure,fees
+how can I pay my fees,fees
+when is the fee deadline,fees
+semester fees,fees
+college fee payment,fees
+fee payment process,fees
+how much fees do I have to pay,fees
+what courses are available,courses
+which courses does the college offer,courses
+tell me about courses,courses
+what programs are available,courses
+available degree programs,courses
+what can I study,courses
+which branches are available,courses
+what departments are there,courses
+tell me about academic programs,courses
+courses offered by college,courses
+when are the exams,exams
+when will exams start,exams
+exam schedule,exams
+exam timetable,exams
+when is my examination,exams
+tell me about exams,exams
+semester examination date,exams
+when are semester exams,exams
+exam dates,exams
+where can I find exam schedule,exams
+when will results come,results
+where can I check my result,results
+how can I check results,results
+semester result,results
+exam result,results
+result date,results
+where are results published,results
+how to download result,results
+tell me about results,results
+when will semester results be declared,results
+where can I find my timetable,timetable
+class timetable,timetable
+lecture schedule,timetable
+today timetable,timetable
+where is the class schedule,timetable
+when are my classes,timetable
+tell me my timetable,timetable
+semester timetable,timetable
+college timetable,timetable
+how can I check my timetable,timetable
+how can I check attendance,attendance
+what is my attendance,attendance
+attendance percentage,attendance
+attendance requirement,attendance
+minimum attendance,attendance
+how much attendance is required,attendance
+attendance rules,attendance
+where can I see attendance,attendance
+attendance shortage,attendance
+tell me about attendance,attendance
+library timings,library
+when does the library open,library
+when does the library close,library
+tell me about library,library
+library facilities,library
+how can I borrow a book,library
+library rules,library
+can I issue books,library
+library membership,library
+where is the library,library
+tell me about hostel,hostel
+hostel facilities,hostel
+how can I apply for hostel,hostel
+hostel admission,hostel
+hostel fees,hostel
+hostel rules,hostel
+is hostel available,hostel
+hostel rooms,hostel
+hostel timings,hostel
+hostel information,hostel
+tell me about placements,placements
+placement process,placements
+how are placements,placements
+campus placement,placements
+placement eligibility,placements
+which companies visit campus,placements
+placement preparation,placements
+when do placements start,placements
+placement cell,placements
+how can I get placement,placements
+are scholarships available,scholarship
+how can I apply for scholarship,scholarship
+scholarship information,scholarship
+scholarship eligibility,scholarship
+scholarship form,scholarship
+who can get scholarship,scholarship
+scholarship process,scholarship
+tell me about scholarships,scholarship
+financial aid,scholarship
+scholarship deadline,scholarship
+what facilities are available,facilities
+college facilities,facilities
+campus facilities,facilities
+tell me about campus,facilities
+what is available on campus,facilities
+sports facilities,facilities
+computer labs,facilities
+laboratories,facilities
+student facilities,facilities
+campus infrastructure,facilities
+academic calendar,academic_calendar
+semester calendar,academic_calendar
+when does semester start,academic_calendar
+when does semester end,academic_calendar
+holiday schedule,academic_calendar
+college holidays,academic_calendar
+academic schedule,academic_calendar
+semester dates,academic_calendar
+when does college reopen,academic_calendar
+academic year schedule,academic_calendar
+how can I contact the college,contact
+college contact number,contact
+college email,contact
+admission office contact,contact
+who should I contact,contact
+contact administration,contact
+contact details,contact
+college office,contact
+how do I contact support,contact
+student support contact,contact
+where can I get college information,general_faq
+student information,general_faq
+I need college information,general_faq
+help me with college information,general_faq
+where can I find information,general_faq
+student support,general_faq
+college help,general_faq
+I have a college question,general_faq
+I need help,general_faq
+can you help with college questions,general_faq
+bye,goodbye
+goodbye,goodbye
+see you,goodbye
+see you later,goodbye
+thank you,goodbye
+thanks,goodbye
+thanks for helping,goodbye
+that is all,goodbye
+exit,goodbye
+have a good day,goodbye
